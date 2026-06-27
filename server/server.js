@@ -12,10 +12,9 @@ const startServer = async () => {
     app.use(cors());
     app.use(express.json());
 
-    app.get("/", (req,res) => {
+    app.get("/", (req, res) => {
         res.send("API is running...");
     })
-
 
     const taskRoutes = require("./router/TaskRouter");
     app.use("/api/tasks", taskRoutes);

@@ -1,12 +1,12 @@
-import React from 'react'
-import HrDashBoard from './components/HrDashBoard'
+import React from 'react';
+import HrDashBoard from './components/HrDashBoard';
 
 const App = () => {
   return (
     <div>
-    <HrDashBoard />
+      <HrDashBoard />
     </div>
-  )
-}
+  );
+};
 
 export default App
